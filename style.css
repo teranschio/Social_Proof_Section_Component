@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 15px;
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+  background-image: url("./images/bg-pattern-top-mobile.svg"),
+    url("./images/bg-pattern-bottom-mobile.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position: top left, bottom right;
+}
+
+main {
+  padding: 5% 2%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.one {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.five-stars img {
+  width: 12px;
+}
+
+.two {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.two-1,
+.two-2,
+.two-3 {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background-color: #f7f2f8;
+  border-radius: 5px;
+}
+
+.three {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.three-1,
+.three-2,
+.three-3 {
+  background-color: #511f50;
+  border-radius: 5px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.three img {
+  border-radius: 50%;
+}
+
+.profile-top {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+h5,
+h1 {
+  color: #511f50;
+}
+
+.one p {
+  color: hsl(303, 10%, 53%);
+  line-height: 18px;
+}
+
+.three p {
+  color: hsl(300, 24%, 96%);
+  line-height: 18px;
+}
+
+.name > p {
+  color: hsl(333, 80%, 67%);
+}
+
+.name > h4 {
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+@media (min-width: 576px) {
+  body {
+    background-image: url("./images/bg-pattern-top-desktop.svg"),
+      url("./images/bg-pattern-bottom-desktop.svg");
+  }
+
+  main {
+    max-width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-rows: 200px 1fr;
+    grid-template-columns: 60% 40%;
+    grid-template-areas:
+      "topLeft topRight"
+      "Bottom Bottom";
+    gap: 0px;
+    row-gap: 40px;
+  }
+
+  .one {
+    width: 80%;
+    grid-area: topLeft;
+    text-align: left;
+  }
+
+  .two {
+    grid-area: topRight;
+    text-align: center;
+  }
+
+  .two > div {
+    width: 75%;
+  }
+
+  .two-2 {
+    position: relative;
+    left: 45px;
+  }
+
+  .two-3 {
+    position: relative;
+    left: 90px;
+  }
+
+  .three {
+    grid-area: Bottom;
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .three-2 {
+    position: relative;
+    top: 10px;
+  }
+
+  .three-3 {
+    position: relative;
+    top: 20px;
+  }
+}
